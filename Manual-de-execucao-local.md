@@ -1,13 +1,13 @@
 # Manual de execução local
 
-## Pré-requisitos
+## 1. Pré-requisitos
 
 - Git
 - Node.js e pnpm
 - Python 3.11 ou superior
 - Docker com Docker Compose
 
-## Configurar ambiente
+## 2. Configurar ambiente
 
 Na raiz do projeto, crie os arquivos locais de ambiente a partir dos exemplos:
 
@@ -25,7 +25,7 @@ Gere as chaves locais do Supabase:
 pnpm supabase:keys
 ```
 
-## Instalar dependências
+## 3. Instalar dependências
 
 Na raiz do projeto:
 
@@ -33,7 +33,7 @@ Na raiz do projeto:
 pnpm install
 ```
 
-## Iniciar os serviços locais
+## 4. Iniciar os serviços locais
 
 Suba os serviços de banco e suporte definidos no Docker Compose:
 
@@ -47,7 +47,7 @@ Aplique as migrations do backend:
 pnpm --filter @api/server db:migration:apply
 ```
 
-## Executar a aplicação
+## 5. Executar a aplicação
 
 Inicie o backend e o aplicativo Expo em paralelo:
 
